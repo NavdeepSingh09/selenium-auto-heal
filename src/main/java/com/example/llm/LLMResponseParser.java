@@ -88,7 +88,7 @@ public class LLMResponseParser {
 
         // Remove common LLM artifacts
         selector = selector
-                .replaceAll("(?i)^(xpath:|css selector:|\"|'|`|```)", "")
+                .replaceAll("(?i)^(xpath:|css selector:|\"|'|`|```|``css)", "")
                 .replaceAll("(?i)(\"|'|`|```)$", "")
                 .replaceAll("\\n", " ")
                 .trim();

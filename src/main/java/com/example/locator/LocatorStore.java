@@ -28,10 +28,10 @@ public class LocatorStore {
                 // load into memory
                 store = mapper.readValue(res, new TypeReference<Map<String, Locator>>() {});
                 // create writable copy in target directory
-                backingFile = new File("locators.json");
+                backingFile = new File("src/main/resources/locators.json");
                 mapper.writerWithDefaultPrettyPrinter().writeValue(backingFile, store);
             } else {
-                backingFile = new File("locators.json");
+                backingFile = new File("src/main/resources/locators.json");
                 if (backingFile.exists()) {
                     store = mapper.readValue(backingFile, new TypeReference<Map<String, Locator>>() {});
                 }

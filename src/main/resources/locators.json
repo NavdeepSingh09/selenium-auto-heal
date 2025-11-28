@@ -1,23 +1,23 @@
 {
-  "login.username": {
-    "key": "login.username",
-    "type": "xpath",
-    "value": "user",
-    "source": "llm",
-    "lastUpdated": "0"
+  "login.username" : {
+    "key" : "login.username",
+    "type" : "css",
+    "value" : "#user-name",
+    "source" : "healed",
+    "lastUpdated" : "2025-11-28 14:08:12 EST"
   },
-  "login.password": {
-    "key": "login.password",
-    "type": "css",
-    "value": "input#password",
-    "source": "llm",
-    "lastUpdated": "0"
+  "login.password" : {
+    "key" : "login.password",
+    "type" : "css",
+    "value" : "input#password",
+    "source" : "llm",
+    "lastUpdated" : "0"
   },
-  "login.submit": {
-    "key": "login.submit",
-    "type": "css",
-    "value": "button.login-btn",
-    "source": "llm",
-    "lastUpdated": "0"
+  "login.submit" : {
+    "key" : "login.submit",
+    "type" : "css",
+    "value" : "#login-button",
+    "source" : "healed",
+    "lastUpdated" : "2025-11-28 14:24:44 EST"
   }
 }
