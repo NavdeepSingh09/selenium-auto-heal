@@ -1,0 +1,23 @@
+{
+  "login.username": {
+    "key": "login.username",
+    "type": "xpath",
+    "value": "user",
+    "source": "llm",
+    "lastUpdated": "0"
+  },
+  "login.password": {
+    "key": "login.password",
+    "type": "css",
+    "value": "input#password",
+    "source": "llm",
+    "lastUpdated": "0"
+  },
+  "login.submit": {
+    "key": "login.submit",
+    "type": "css",
+    "value": "button.login-btn",
+    "source": "llm",
+    "lastUpdated": "0"
+  }
+}

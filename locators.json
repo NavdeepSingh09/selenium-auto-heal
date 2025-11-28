@@ -1,0 +1,23 @@
+{
+  "login.username" : {
+    "key" : "login.username",
+    "type" : "css",
+    "value" : "#user-name",
+    "source" : "healed",
+    "lastUpdated" : "2025-11-28 13:30:26 EST"
+  },
+  "login.password" : {
+    "key" : "login.password",
+    "type" : "css",
+    "value" : "input#password",
+    "source" : "llm",
+    "lastUpdated" : "0"
+  },
+  "login.submit" : {
+    "key" : "login.submit",
+    "type" : "css",
+    "value" : "#login-button",
+    "source" : "healed",
+    "lastUpdated" : "2025-11-28 13:32:53 EST"
+  }
+}
